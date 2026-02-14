@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Book E-Portfolio</title>
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+
+<div class="book-container">
+
+
+    <!-- Checkbox controlling the flipping page -->
+    <input type="checkbox" id="flip" class="page-toggle">
+
+    <!-- Book -->
+    <div class="book">
+        <div class="book-cover"></div>
+        <div class="spine"></div>
+
+        <!-- Left page (static) -->
+        <div class="page left-page">
+            <div class="front">
+                <h2>Who am I?</h2>
+                <div class="content">
+                    <img src="My Face V2.jpg" alt="Me">
+                    <p>Hello! I’m John Rayver, a web developer with the passion of reading. This is my e-portfolio prototype work.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right page (flippable) -->
+        <div class="page right-page">
+            <div class="front">
+                <h2>Projects</h2>
+                <div class="content">
+                    <img src="booksite.png" class="special" alt="Project 1">
+                    <p>Project 1: A website I created using only HTML and CSS, without any additions. Yes, even the page turning was done with CSS, so it seems a bit wonky, bit it works.</p>
+                </div>
+            </div>
+            <div class="back">
+                <h2>My Skills</h2>
+                <div class="content">
+                    <p>Skill 1: HTML Coding.</p>
+                    <p>Skill 2: CSS Styling (includes Tailwind and Bootstrap).</p>
+                    <p>Skill 3: Javascript (Basics).</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right page behind flipping page -->
+        <div class="page right-behind">
+            <div class="front">
+                <h2>Contact Me</h2>
+                <div class="content">
+                    <p>Email: jramangyen@gmail.com.com</p>
+                    <p>Phone: +639858478291</p>
+                    <p>Facebook: https://www.facebook.com/profile.php?id=61585306884146</p>
+                    <p><strong>The End</strong></p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Buttons -->
+    <label for="flip" class="flip-button left">&#10094;</label>
+    <label for="flip" class="flip-button right">&#10095;</label>
+
+</div>
+
+</body>
+</html>
